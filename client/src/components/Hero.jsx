@@ -1,11 +1,10 @@
 import { useState, useEffect } from 'react'
 import { personalInfo } from '../data/portfolioData'
-import ProfileCard from './ProfileCard'
 import '../styles/hero.css'
 
 export default function Hero() {
   const [typedText, setTypedText] = useState('')
-  const fullText = 'AI & Data Science Student · Full Stack Developer · Hackathon Builder'
+  const fullText = 'AI & Data Science Student · Full Stack Developer '
 
   useEffect(() => {
     let index = 0
@@ -106,21 +105,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="hero-profile-card">
-          <ProfileCard
-            name={personalInfo.name}
-            title="AI & Data Science Student"
-            handle="abhishekkalimath18"
-            status="Online"
-            contactText="Contact Me"
-            showUserInfo={false}
-            avatarUrl="/avatar.jpeg"
-            iconUrl=""
-            behindGlowEnabled
-            innerGradient="linear-gradient(145deg, rgba(8, 18, 38, 0.85), rgba(8, 18, 38, 0.2))"
-            onContactClick={() => scrollToSection('contact')}
-          />
-        </div>
+
       </div>
     </section>
   )
