@@ -1,0 +1,8 @@
+/* Minimal app styles */
+html, body, #root {
+  height: 100%;
+}
+
+main {
+  display: block;
+}
