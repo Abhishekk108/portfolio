@@ -38,10 +38,6 @@ export default function Hero() {
             {typedText}
             <span className="cursor">|</span>
           </p>
-          <p className="hero-bio">
-            3rd year B.Tech student at PES Modern College of Engineering, building 
-            real-world systems in fraud detection, blood donation, and AI-powered welfare tools.
-          </p>
 
           <div className="hero-cta">
             <button 
