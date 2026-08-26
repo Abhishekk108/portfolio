@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { personalInfo } from '../data/portfolioData'
+import ElectricBorder from './ElectricBorder'
 import '../styles/hero.css'
 
 export default function Hero() {
@@ -103,6 +104,26 @@ export default function Hero() {
               </svg>
             </a>
           </div>
+        </div>
+
+        <div className="hero-electric-card">
+          <ElectricBorder
+            color="#ffffffff"
+            speed={1}
+            chaos={0.1}
+            borderRadius={16}
+            style={{ 
+              width: '350px',
+              height: '480px'
+            }}
+          >
+            <img src="./public/avatar.jpeg" alt=""  style={{
+    width: "100%",
+    height: "480px",
+    objectFit: "cover",
+    display: "block",
+  }}/>
+          </ElectricBorder>
         </div>
 
 
