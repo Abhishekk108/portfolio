@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { personalInfo } from '../data/portfolioData'
 import ElectricBorder from './ElectricBorder'
+import Threads from './Threads'
 import '../styles/hero.css'
 
 export default function Hero() {
@@ -30,6 +31,12 @@ export default function Hero() {
 
   return (
     <section id="hero" className="hero">
+      <Threads
+        color={[0.23, 0.51, 0.96]}
+        amplitude={1}
+        distance={0}
+        enableMouseInteraction={true}
+      />
       <div className="container hero-content hero-grid">
         <div className="hero-text">
           <p className="hero-greeting">Hi, I'm</p>
