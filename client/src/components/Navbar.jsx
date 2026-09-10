@@ -1,10 +1,11 @@
+import { useEffect, useState } from 'react'
 import CardNav from './CardNav'
 
 const navItems = [
   {
     label: 'About',
-    bgColor: '#1b1722',
-    textColor: '#fff',
+    bgColor: 'var(--bg-secondary)',
+    textColor: 'var(--text-primary)',
     links: [
       { label: 'Overview', href: '#about', ariaLabel: 'Go to About section' },
       { label: 'Skills', href: '#skills', ariaLabel: 'Go to Skills section' },
@@ -13,8 +14,8 @@ const navItems = [
   },
   {
     label: 'Work',
-    bgColor: '#2f293a',
-    textColor: '#fff',
+    bgColor: 'var(--bg-card)',
+    textColor: 'var(--text-primary)',
     links: [
       { label: 'Projects', href: '#projects', ariaLabel: 'Go to Projects section' },
       { label: 'GitHub', href: 'https://github.com/abhishek1101', ariaLabel: 'Visit GitHub profile' },
@@ -23,8 +24,8 @@ const navItems = [
   },
   {
     label: 'Connect',
-    bgColor: '#2f293a',
-    textColor: '#fff',
+    bgColor: 'var(--bg-card)',
+    textColor: 'var(--text-primary)',
     links: [
       { label: 'Contact', href: '#contact', ariaLabel: 'Go to Contact section' },
       { label: 'Email', href: 'mailto:abhishekjadhav3010@gmail.com', ariaLabel: 'Send an email' },
@@ -34,15 +35,25 @@ const navItems = [
 ]
 
 export default function Navbar() {
+  const [isDarkMode, setIsDarkMode] = useState(() => localStorage.getItem('theme') === 'dark')
+
+  useEffect(() => {
+    const theme = isDarkMode ? 'dark' : 'light'
+    document.documentElement.dataset.theme = theme
+    localStorage.setItem('theme', theme)
+  }, [isDarkMode])
+
   return (
     <CardNav
       logo=""
       logoAlt="Abhishek portfolio"
       items={navItems}
-      baseColor="rgba(255,255,255,0.96)"
-      menuColor="#111"
-      buttonBgColor="#111"
-      buttonTextColor="#fff"
+      baseColor="var(--bg-card)"
+      menuColor="var(--text-primary)"
+      buttonBgColor="var(--accent)"
+      buttonTextColor="var(--bg-card)"
+      isDarkMode={isDarkMode}
+      onToggleTheme={() => setIsDarkMode(current => !current)}
       ease="power3.out"
       ctaLabel="Resume"
       ctaHref="/resume.pdf"

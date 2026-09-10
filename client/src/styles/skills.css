@@ -37,7 +37,7 @@
 }
 
 .skill-list-item {
-  color: #e5f7ff;
+  color: var(--text-primary);
   font-size: 0.96rem;
   line-height: 1.4;
 }

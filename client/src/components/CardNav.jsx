@@ -17,7 +17,9 @@ const CardNav = ({
   ctaHref,
   ctaTarget,
   ctaRel,
-  onCtaClick
+  onCtaClick,
+  isDarkMode = false,
+  onToggleTheme
 }) => {
   const [isHamburgerOpen, setIsHamburgerOpen] = useState(false)
   const [isExpanded, setIsExpanded] = useState(false)
@@ -175,16 +177,27 @@ const CardNav = ({
             {logo ? <img src={logo} alt={logoAlt} className="logo" /> : <span className="logo-text-mark">AK</span>}
           </div>
 
-          {ctaHref ? ctaContent : (
+          <div className="card-nav-actions">
             <button
               type="button"
-              className="card-nav-cta-button"
-              style={{ backgroundColor: buttonBgColor, color: buttonTextColor }}
-              onClick={onCtaClick}
+              className="theme-toggle"
+              onClick={onToggleTheme}
+              aria-label={isDarkMode ? 'Switch to light theme' : 'Switch to dark theme'}
+              title={isDarkMode ? 'Switch to light theme' : 'Switch to dark theme'}
             >
-              {ctaLabel}
+              {isDarkMode ? '☀' : '☾'}
             </button>
-          )}
+            {ctaHref ? ctaContent : (
+              <button
+                type="button"
+                className="card-nav-cta-button"
+                style={{ backgroundColor: buttonBgColor, color: buttonTextColor }}
+                onClick={onCtaClick}
+              >
+                {ctaLabel}
+              </button>
+            )}
+          </div>
         </div>
 
         <div className="card-nav-content" aria-hidden={!isExpanded}>

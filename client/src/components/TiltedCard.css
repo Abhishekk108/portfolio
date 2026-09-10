@@ -57,10 +57,10 @@
   left: 0;
   top: 0;
   border-radius: 4px;
-  background-color: #fff;
+  background-color: var(--bg-card, #FFFFFF);
   padding: 4px 10px;
   font-size: 10px;
-  color: #2d2d2d;
+  color: var(--text-primary, #0F172A);
   opacity: 0;
   z-index: 3;
 }
