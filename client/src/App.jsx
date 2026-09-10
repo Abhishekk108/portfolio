@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import './App.css'
+import SplashCursor from './components/SplashCursor'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
@@ -14,6 +15,7 @@ export default function App() {
 
   return (
     <>
+      <SplashCursor />
       <Navbar />
       <main>
         <Hero />
