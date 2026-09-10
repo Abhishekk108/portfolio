@@ -192,7 +192,11 @@ const ElectricBorder = ({
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       ctx.scale(dpr, dpr);
 
-      ctx.strokeStyle = color;
+      const resolvedColor = color.startsWith('var(')
+        ? getComputedStyle(container).getPropertyValue(color.slice(4, -1).trim()).trim()
+        : color;
+
+      ctx.strokeStyle = resolvedColor || color;
       ctx.lineWidth = 1;
       ctx.lineCap = 'round';
       ctx.lineJoin = 'round';

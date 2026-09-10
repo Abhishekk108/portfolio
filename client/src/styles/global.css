@@ -4,6 +4,7 @@
   --bg-card: #FFFFFF;
   --accent: #2563EB;
   --accent-hover: #1D4ED8;
+  --electric-effect-color: #2563EB;
   --accent-soft: rgba(37, 99, 235, 0.1);
   --accent-glow: 0 0 20px rgba(37, 99, 235, 0.3);
   --text-primary: #0F172A;
@@ -23,6 +24,7 @@
   --bg-card: #FFFFFF;
   --accent: #2563EB;
   --accent-hover: #1D4ED8;
+  --electric-effect-color: #2563EB;
   --accent-soft: rgba(37, 99, 235, 0.1);
   --accent-glow: 0 0 20px rgba(37, 99, 235, 0.3);
   --text-primary: #0F172A;
@@ -37,6 +39,7 @@
   --bg-card: #1E293B;
   --accent: #3B82F6;
   --accent-hover: #2563EB;
+  --electric-effect-color: #ffffff;
   --accent-soft: rgba(59, 130, 246, 0.1);
   --accent-glow: 0 0 20px rgba(59, 130, 246, 0.3);
   --text-primary: #F8FAFC;

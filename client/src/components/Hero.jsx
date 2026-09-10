@@ -108,7 +108,7 @@ export default function Hero() {
 
         <div className="hero-electric-card">
           <ElectricBorder
-            color="#ffffffff"
+            color="var(--electric-effect-color)"
             speed={1}
             chaos={0.1}
             borderRadius={16}
