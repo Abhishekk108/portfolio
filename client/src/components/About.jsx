@@ -16,20 +16,23 @@ export default function About() {
           <div className="about-grid">
             <div className="about-text">
               <p>
-                Currently pursuing <strong>{education.degree}</strong> at{' '}
-                <strong>{education.college}</strong>, I'm passionate about building 
-                full-stack applications that solve real-world problems.
+                I'm a <strong>B.Tech student specializing in Artificial Intelligence &amp; Data Science</strong> at{' '}
+                <strong>PES Modern College of Engineering, Pune</strong>, with a strong interest in{' '}
+                <strong>software development, backend engineering, and AI-driven applications</strong>.
               </p>
               <p>
-                My journey in tech has been driven by curiosity and hands-on learning. 
-                From graph algorithms to data visualization, I love exploring how 
-                different technologies can come together to create impactful solutions.
+                I enjoy turning ideas into practical, scalable solutions and continuously strengthen my skills through{' '}
+                <strong>DSA, full-stack development, and hands-on projects</strong>. I've worked with technologies across the
+                frontend, backend, databases, and AI ecosystem, and I'm particularly interested in building systems that are
+                both technically sound and useful in the real world.
               </p>
               <p>
-                As a hackathon enthusiast, I've competed at national-level events, 
-                leading teams to build systems in fraud detection, healthcare, and 
-                AI-powered welfare tools. These experiences have sharpened my ability 
-                to work under pressure and deliver functional products in tight deadlines.
+                Beyond development, I actively participate in <strong>hackathons and technical projects</strong>, where I've
+                collaborated with teams to design and build solutions under tight deadlines. These experiences have helped me
+                develop a strong problem-solving mindset, adaptability, and the ability to turn concepts into working products.
+              </p>
+              <p>
+                I'm always looking to learn, build, and take on challenging problems that push me to grow as a developer.
               </p>
 
               <div className="about-stats">
