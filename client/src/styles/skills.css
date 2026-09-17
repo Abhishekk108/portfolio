@@ -23,12 +23,20 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  transition: color var(--transition), text-shadow var(--transition);
 }
 
 .category-label::before {
   content: '//';
   color: var(--text-muted);
   font-size: 1rem;
+  transition: color var(--transition);
+}
+
+.category-label:hover,
+.category-label:hover::before {
+  color: var(--accent-hover);
+  text-shadow: var(--accent-glow);
 }
 
 .skill-list {
@@ -40,6 +48,42 @@
   color: var(--text-primary);
   font-size: 0.96rem;
   line-height: 1.4;
+  width: fit-content;
+  position: relative;
+  transition: color var(--transition), transform var(--transition), text-shadow var(--transition);
+}
+
+.skill-list-item::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -0.15rem;
+  left: 0;
+  height: 1px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform var(--transition);
+}
+
+.skill-list-item:hover {
+  color: var(--accent);
+  transform: translateX(0.35rem);
+  text-shadow: var(--accent-glow);
+}
+
+.skill-list-item:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .category-label,
+  .category-label::before,
+  .skill-list-item,
+  .skill-list-item::after {
+    transition: none;
+  }
 }
 
 @media (max-width: 768px) {
