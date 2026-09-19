@@ -10,9 +10,6 @@ export default function Footer() {
         <div className="footer-content">
           <div className="footer-left">
             <div className="footer-logo">
-              <span className="logo-bracket">{'<'}</span>
-              <span className="logo-text">AK</span>
-              <span className="logo-bracket">{'/>'}</span>
             </div>
             <p className="footer-tagline">
               Building impactful solutions, one line of code at a time.
