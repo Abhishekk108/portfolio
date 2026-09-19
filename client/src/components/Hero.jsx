@@ -124,12 +124,17 @@ export default function Hero() {
               height: '480px'
             }}
           >
-            <img src="./public/avatar.jpeg" alt=""  style={{
-    width: "100%",
-    height: "480px",
-    objectFit: "cover",
-    display: "block",
-  }}/>
+            <img
+              src="./public/avatar.jpeg"
+              alt="Abhishek"
+              className="hero-portrait"
+              style={{
+                width: '100%',
+                height: '480px',
+                objectFit: 'cover',
+                display: 'block'
+              }}
+            />
           </ElectricBorder>
         </div>
 

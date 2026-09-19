@@ -200,6 +200,15 @@
   align-items: center;
 }
 
+.hero-electric-card .eb-content {
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.hero-portrait {
+  border-radius: 16px;
+}
+
 .electric-card-content {
   padding: 2rem;
   height: 100%;
