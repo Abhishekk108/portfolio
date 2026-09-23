@@ -10,15 +10,10 @@
 
 .project-card {
   width: 100%;
-  background: rgba(255, 255, 255, 0.18);
-  border: 1px solid rgba(148, 163, 184, 0.3);
-  border-radius: 22px;
-  overflow: hidden;
   transition: var(--transition);
-  position: relative;
   display: grid;
   grid-template-columns: minmax(220px, 1.05fr) minmax(0, 1.2fr);
-  box-shadow: none;
+  gap: 1.5rem;
 }
 
 .projects-grid > .project-card:nth-child(odd) {
@@ -46,30 +41,29 @@
 }
 
 .project-card:hover {
-  border-color: var(--accent);
   transform: translateY(-5px);
-  box-shadow: 0 10px 40px var(--accent-soft);
 }
 
 .project-visual {
   position: relative;
   min-height: 220px;
   display: flex;
-  align-items: end;
-  justify-content: flex-start;
-  padding: 1.2rem;
+  align-items: center;
+  justify-content: center;
 }
 
 .project-visual img {
-  position: absolute;
-  inset: 0.5rem;
-  width: calc(100% - 1rem);
-  height: calc(100% - 1rem);
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
 }
 
 .project-info {
   padding: 1.5rem 1.5rem 1.25rem;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 22px;
 }
 
 .project-header {
@@ -141,7 +135,6 @@
 
   .project-visual {
     min-height: 180px;
-    border-right: none;
   }
 
   .project-title {
