@@ -73,6 +73,102 @@ export const projects = [
     visualStyle: {
       background: 'linear-gradient(135deg, rgba(236,72,153,0.24), rgba(15,23,42,0.9))'
     }
+  },
+  {
+    id: 3,
+    title: 'Shortify',
+    subtitle: 'Full-Stack URL Shortener & Analytics Platform',
+    summary: 'URL shortener with custom aliases, per-user click analytics, and JWT authentication for guest and registered users.',
+    tags: ['React 19', 'FastAPI', 'PostgreSQL', 'JWT', 'Recharts'],
+    date: '2025',
+    github: 'https://github.com/Abhishekk108/Shortify',
+    description: 'URL shortener with custom aliases, per-user click analytics, and JWT authentication supporting both guest and registered users, built on a FastAPI backend with a React dashboard.',
+    bullets: ['Custom aliasing', 'Click analytics', 'JWT auth', 'Rate-limited guest flow'],
+    highlight: null,
+    visual: 'Shortify',
+    visualStyle: {
+      background: 'linear-gradient(135deg, rgba(14,165,233,0.25), rgba(15,23,42,0.88))'
+    }
+  },
+  {
+    id: 4,
+    title: 'TaskPilot',
+    subtitle: 'AI-Powered Task Management Agent',
+    summary: 'CLI-based AI todo agent that turns natural-language commands into managed tasks using LLM interpretation and persisted schemas.',
+    tags: ['Node.js', 'Groq LLM', 'PostgreSQL', 'Drizzle ORM', 'Docker'],
+    date: '2025',
+    github: 'https://github.com/Abhishekk108/TaskPilot',
+    description: 'CLI-based AI todo agent that manages tasks through natural language, using an LLM to interpret commands and a Postgres-backed store with schema-driven migrations for persistence.',
+    bullets: ['Natural-language task handling', 'Postgres persistence', 'Schema migrations', 'LLM orchestration'],
+    highlight: null,
+    visual: 'TaskPilot',
+    visualStyle: {
+      background: 'linear-gradient(135deg, rgba(45,212,191,0.2), rgba(15,23,42,0.9))'
+    }
+  },
+  {
+    id: 5,
+    title: 'ContIq',
+    subtitle: 'RAG-Powered Document Q&A Platform',
+    summary: 'Document Q&A system that turns PDFs into a source-grounded knowledge base with local embeddings and streaming answers.',
+    tags: ['React', 'Node.js', 'Express', 'Qdrant', 'Groq LLM', 'MongoDB'],
+    date: '2025',
+    github: 'https://github.com/Abhishekk108/ContIq',
+    description: 'Full-stack Retrieval-Augmented Generation app that turns uploaded PDFs into an interactive, source-grounded knowledge base using local embeddings, vector search, and streaming LLM answers with cited sources to minimize hallucinations.',
+    bullets: ['PDF ingestion', 'Vector search', 'Cited answers', 'RAG pipeline'],
+    highlight: null,
+    visual: 'ContIq',
+    visualStyle: {
+      background: 'linear-gradient(135deg, rgba(168,85,247,0.22), rgba(15,23,42,0.9))'
+    }
+  },
+  {
+    id: 6,
+    title: 'NotesHub',
+    subtitle: 'Notes Management System',
+    summary: 'Core PHP notes app with CRUD, categories, and dashboard summaries built using PDO and prepared statements.',
+    tags: ['PHP', 'MySQL', 'PDO', 'Bootstrap 5', 'JavaScript'],
+    date: '2024',
+    github: 'https://github.com/Abhishekk108/NotesHub',
+    description: 'Core PHP notes app with full CRUD, category-based organization, and a dashboard with summary stats built as a clean, foundational project around PDO and prepared statements.',
+    bullets: ['CRUD notes', 'Category organization', 'Dashboard stats', 'Secure SQL queries'],
+    highlight: null,
+    visual: 'NotesHub',
+    visualStyle: {
+      background: 'linear-gradient(135deg, rgba(251,146,60,0.22), rgba(15,23,42,0.9))'
+    }
+  },
+  {
+    id: 7,
+    title: 'CloudCast',
+    subtitle: 'AI Weather Agent',
+    summary: 'Conversational weather assistant that chooses tools, compares cities, and streams grounded answers from weather APIs.',
+    tags: ['React 19', 'Node.js', 'Express', 'Groq LLM', 'WeatherAPI', 'Zod'],
+    date: '2025',
+    github: 'https://github.com/Abhishekk108/CloudCast',
+    description: 'Full-stack conversational weather assistant where an LLM acts as a tool-calling orchestrator deciding which weather APIs to query, chaining calls for multi-city comparisons, and streaming grounded natural-language answers back token-by-token.',
+    bullets: ['Tool-calling LLM', 'Multi-city analysis', 'Streaming responses', 'API orchestration'],
+    highlight: null,
+    visual: 'CloudCast',
+    visualStyle: {
+      background: 'linear-gradient(135deg, rgba(96,165,250,0.2), rgba(15,23,42,0.9))'
+    }
+  },
+  {
+    id: 8,
+    title: 'Eligify',
+    subtitle: 'Multilingual Welfare Scheme Discovery Engine',
+    summary: 'AI-driven welfare discovery engine that helps people find eligible government schemes using rule matching and multilingual explanations.',
+    tags: ['React', 'Node.js', 'Express', 'Groq AI', 'PWA'],
+    date: '2026',
+    github: 'https://github.com/Abhishekk108/Eligify',
+    description: 'AI-driven platform built at Pragyantra Hackathon that helps persons with disabilities in India discover government welfare schemes they qualify for using rule-based eligibility matching and AI-generated multilingual explanations, with offline PWA support.',
+    bullets: ['Eligibility matching', 'Multilingual explanations', 'Offline PWA', 'Hackathon project'],
+    highlight: null,
+    visual: 'Eligify',
+    visualStyle: {
+      background: 'linear-gradient(135deg, rgba(34,197,94,0.2), rgba(15,23,42,0.9))'
+    }
   }
 ]
 
