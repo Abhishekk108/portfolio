@@ -84,6 +84,10 @@ export const skillCategories = [
     skills: ['MongoDB', 'Firebase Firestore']
   },
   {
+    label: 'AI & ML',
+    skills: ['RAG', 'LLM Workflows', 'Prompt Engineering', 'Vector Search', 'Model Fine-tuning', 'NLP', 'Computer Vision']
+  },
+  {
     label: 'Python Libraries',
     skills: ['NumPy', 'Pandas', 'Matplotlib', 'Seaborn', 'Scikit-learn']
   },
