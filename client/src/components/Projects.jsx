@@ -5,6 +5,9 @@ import '../styles/projects.css'
 
 export default function Projects() {
   const ref = useScrollReveal()
+  const sortedProjects = [...projects].sort((firstProject, secondProject) => {
+    return new Date(secondProject.date) - new Date(firstProject.date)
+  })
 
   return (
     <section id="projects" className="projects">
@@ -15,7 +18,7 @@ export default function Projects() {
           </h2>
 
           <div className="projects-grid">
-            {projects.map((project) => (
+            {sortedProjects.map((project) => (
               <ProjectCard key={project.id} project={project} />
             ))}
           </div>
