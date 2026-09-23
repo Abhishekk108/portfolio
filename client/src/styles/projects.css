@@ -21,6 +21,33 @@
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
+.projects-grid > .project-card:nth-child(odd) {
+  grid-template-areas: 'visual info';
+}
+
+.projects-grid > .project-card:nth-child(even) {
+  grid-template-areas: 'info visual';
+}
+
+.projects-grid > .project-card:nth-child(odd) .project-visual {
+  grid-area: visual;
+  border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+.projects-grid > .project-card:nth-child(even) .project-visual {
+  grid-area: visual;
+  border-right: none;
+  border-left: 1px solid rgba(255,255,255,0.08);
+}
+
+.projects-grid > .project-card:nth-child(odd) .project-info {
+  grid-area: info;
+}
+
+.projects-grid > .project-card:nth-child(even) .project-info {
+  grid-area: info;
+}
+
 .project-card:hover {
   border-color: var(--accent);
   transform: translateY(-5px);
