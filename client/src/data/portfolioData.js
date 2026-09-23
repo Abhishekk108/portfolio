@@ -36,6 +36,7 @@ export const projects = [
     id: 1,
     title: 'Fraud Netra',
     subtitle: 'Financial Fraud Detection System',
+    summary: 'AI-powered fraud intelligence platform for detecting suspicious money movement patterns and hidden fraud rings.',
     tags: ['React', 'Node.js', 'Express', 'Graphs', 'Visualization'],
     date: 'Jan 2026',
     github: 'https://github.com/Abhishekk108/fraud-netra',
@@ -46,12 +47,17 @@ export const projects = [
       'Interactive 2D and 3D network visualizations to highlight suspicious accounts and fraud rings',
       'Downloadable JSON reports with risk scoring for identified accounts'
     ],
-    highlight: '🏆 Built at RIFT 2026 Hackathon'
+    highlight: '🏆 Built at RIFT 2026 Hackathon',
+    visual: 'Fraud Netra',
+    visualStyle: {
+      background: 'linear-gradient(135deg, rgba(59,130,246,0.26), rgba(15,23,42,0.9))'
+    }
   },
   {
     id: 2,
     title: 'BloodConnect',
     subtitle: 'Blood Donor Management System',
+    summary: 'Live donor discovery and availability tracking system that connects blood seekers with nearby donors faster.',
     tags: ['React 19', 'Firebase Auth', 'Firestore', 'Leaflet'],
     date: 'Dec 2025',
     github: 'https://github.com/Abhishekk108/bloodconnect',
@@ -62,7 +68,11 @@ export const projects = [
       'Availability management with eligibility checks (90-day donation gap validation)',
       'Toast-based real-time notifications for user feedback and action handling'
     ],
-    highlight: null
+    highlight: null,
+    visual: 'BloodConnect',
+    visualStyle: {
+      background: 'linear-gradient(135deg, rgba(236,72,153,0.24), rgba(15,23,42,0.9))'
+    }
   }
 ]
 
