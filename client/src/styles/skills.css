@@ -1,10 +1,5 @@
-.container{
-  width : 100rem !important; 
-}
-
 .skills {
   background: var(--bg-secondary);
-   
 }
 
 .skills-grid {
@@ -32,6 +27,13 @@
 
 .category-label {
   margin-bottom: 1rem;
+  color: var(--accent);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+  font-family: var(--font-display);
+  text-shadow: none;
 }
 
 .skill-list {
