@@ -20,9 +20,15 @@ export const coursework = [
   'Data Structures & Algorithms',
   'Computer Networks',
   'Artificial Intelligence',
+  'Machine Learning',
   'Operating Systems',
   'Object Oriented Programming',
-  'Data Science'
+  'Data Science',
+  'Database Management Systems',
+  'Probability & Statistics',
+  'Discrete Mathematics',
+  'Software Engineering',
+  'Web Technologies'
 ]
 
 export const projects = [
