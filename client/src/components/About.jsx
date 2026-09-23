@@ -21,18 +21,13 @@ export default function About() {
                 <strong>software development, backend engineering, and AI-driven applications</strong>.
               </p>
               <p>
-                I enjoy turning ideas into practical, scalable solutions and continuously strengthen my skills through{' '}
-                <strong>DSA, full-stack development, and hands-on projects</strong>. I've worked with technologies across the
-                frontend, backend, databases, and AI ecosystem, and I'm particularly interested in building systems that are
-                both technically sound and useful in the real world.
+                I enjoy building practical solutions that combine <strong>clean software engineering with intelligent technologies</strong>. My experience spans{' '}
+                <strong>full-stack development, backend systems, databases, AI/ML, and REST APIs</strong>, while I continuously strengthen my{' '}
+                problem-solving skills through <strong>Data Structures &amp; Algorithms and competitive programming</strong>.
               </p>
               <p>
-                Beyond development, I actively participate in <strong>hackathons and technical projects</strong>, where I've
-                collaborated with teams to design and build solutions under tight deadlines. These experiences have helped me
-                develop a strong problem-solving mindset, adaptability, and the ability to turn concepts into working products.
-              </p>
-              <p>
-                I'm always looking to learn, build, and take on challenging problems that push me to grow as a developer.
+                I'm particularly interested in <strong>backend engineering and AI-powered software</strong>, and I'm always looking for opportunities to work on challenging problems,{' '}
+                explore new technologies, and grow as a software engineer.
               </p>
 
               <div className="about-stats">
