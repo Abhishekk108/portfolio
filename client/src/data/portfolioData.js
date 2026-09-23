@@ -49,6 +49,7 @@ export const projects = [
     ],
     highlight: '🏆 Built at RIFT 2026 Hackathon',
     visual: 'Fraud Netra',
+    image: '/projects/fraud-netra.jpg',
     visualStyle: {
       background: 'linear-gradient(135deg, rgba(59,130,246,0.26), rgba(15,23,42,0.9))'
     }
@@ -70,6 +71,7 @@ export const projects = [
     ],
     highlight: null,
     visual: 'BloodConnect',
+    image: '/projects/bloodconnect.png',
     visualStyle: {
       background: 'linear-gradient(135deg, rgba(236,72,153,0.24), rgba(15,23,42,0.9))'
     }
@@ -166,6 +168,7 @@ export const projects = [
     bullets: ['Eligibility matching', 'Multilingual explanations', 'Offline PWA', 'Hackathon project'],
     highlight: null,
     visual: 'Eligify',
+    image: '/projects/eligify.jpg',
     visualStyle: {
       background: 'linear-gradient(135deg, rgba(34,197,94,0.2), rgba(15,23,42,0.9))'
     }

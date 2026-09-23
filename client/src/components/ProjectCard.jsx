@@ -2,6 +2,7 @@ export default function ProjectCard({ project }) {
   return (
     <div className="project-card">
       <div className="project-visual" style={project.visualStyle || { background: 'linear-gradient(135deg, rgba(59,130,246,0.2), rgba(15,23,42,0.9))' }}>
+        {project.image && <img src={project.image} alt={`${project.title} preview`} />}
         <span>{project.visual}</span>
       </div>
 
