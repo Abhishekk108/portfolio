@@ -88,6 +88,7 @@ export const projects = [
     bullets: ['Custom aliasing', 'Click analytics', 'JWT auth', 'Rate-limited guest flow'],
     highlight: null,
     visual: 'Shortify',
+    image: '/projects/shortify.png',
     visualStyle: {
       background: 'linear-gradient(135deg, rgba(14,165,233,0.25), rgba(15,23,42,0.88))'
     }
