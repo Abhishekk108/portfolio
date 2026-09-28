@@ -153,6 +153,7 @@ export const projects = [
     bullets: ['Tool-calling LLM', 'Multi-city analysis', 'Streaming responses', 'API orchestration'],
     highlight: null,
     visual: 'CloudCast',
+    image: '/projects/CloudCast.png',
     visualStyle: {
       background: 'linear-gradient(135deg, rgba(96,165,250,0.2), rgba(15,23,42,0.9))'
     }
