@@ -137,6 +137,7 @@ export const projects = [
     bullets: ['CRUD notes', 'Category organization', 'Dashboard stats', 'Secure SQL queries'],
     highlight: null,
     visual: 'NotesHub',
+    image: '/projects/Noteshub.png',
     visualStyle: {
       background: 'linear-gradient(135deg, rgba(251,146,60,0.22), rgba(15,23,42,0.9))'
     }
