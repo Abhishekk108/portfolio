@@ -7,9 +7,9 @@
 }
 
 .pill-nav {
-  display: flex;
+  display: grid;
+  grid-template-columns: 2.5rem 1fr auto;
   align-items: center;
-  gap: 0.5rem;
   padding: 0.3rem 0.6rem;
   width: 40rem;
   background: var(--text-primary);
@@ -39,11 +39,20 @@
   color: #FFFFFF;
 }
 
+.pill-nav-logo,
 .pill-nav-items,
 .pill-nav-actions {
   display: flex;
   align-items: center;
+}
+
+.pill-nav-items {
+  justify-content: center;
   gap: 0.25rem;
+}
+
+.pill-nav-actions {
+  justify-content: flex-end;
 }
 
 .pill {
@@ -64,6 +73,17 @@
   background: var(--accent);
   color: #FFFFFF;
   transition: background-color 0.2s ease;
+  gap: 0.4rem;
+}
+
+.pill-download-icon {
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
 }
 
 @media (max-width: 768px) {

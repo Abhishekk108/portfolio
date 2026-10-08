@@ -9,9 +9,11 @@ export default function PillNav() {
   return (
     <div className="pill-nav-container">
       <nav className="pill-nav" aria-label="Primary navigation">
-        <a className="pill-logo" href="#hero" aria-label="Go to home">
-          AK
-        </a>
+        <div className="pill-nav-logo">
+          <a className="pill-logo" href="#hero" aria-label="Go to home">
+            AK
+          </a>
+        </div>
 
         <div className="pill-nav-items">
           {items.map((item) => (
@@ -23,7 +25,10 @@ export default function PillNav() {
 
         <div className="pill-nav-actions">
           <a className="pill-resume" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
-            Resume
+            <span>Resume</span>
+            <svg className="pill-download-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14" />
+            </svg>
           </a>
         </div>
       </nav>
