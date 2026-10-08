@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react'
 import { personalInfo } from '../data/portfolioData'
-import ElectricBorder from './ElectricBorder'
 import Threads from './Threads'
 import '../styles/hero.css'
 
@@ -113,29 +112,14 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="hero-electric-card">
-          <ElectricBorder
-            color="var(--electric-effect-color)"
-            speed={1}
-            chaos={0.1}
-            borderRadius={16}
-            style={{ 
-              width: '350px',
-              height: '480px'
-            }}
-          >
+        <div className="hero-image-card">
+          <div className="hero-image-frame">
             <img
               src="./public/avatar.jpeg"
               alt="Abhishek"
               className="hero-portrait"
-              style={{
-                width: '100%',
-                height: '480px',
-                objectFit: 'cover',
-                display: 'block'
-              }}
             />
-          </ElectricBorder>
+          </div>
         </div>
 
 
