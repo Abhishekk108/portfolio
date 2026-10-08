@@ -59,21 +59,55 @@
   padding: 0 1rem;
   background: var(--site-bg);
   color: var(--text-primary);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  transition: color 0.2s ease;
+}
+
+.pill::before,
+.pill-resume::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -90%;
+  width: 180%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--accent);
+  transform: translateX(-50%) scale(0);
+  transform-origin: center bottom;
+  transition: transform 0.45s ease;
+  pointer-events: none;
 }
 
 .pill:hover,
 .pill-resume:hover {
-  background: var(--accent);
   color: #FFFFFF;
+}
+
+.pill:hover::before,
+.pill-resume:hover::before {
+  transform: translateX(-50%) scale(1);
+}
+
+.pill > span,
+.pill-resume > span,
+.pill-download-icon {
+  position: relative;
+  z-index: 1;
 }
 
 .pill-resume {
   padding: 0 1rem;
   background: var(--accent);
   color: #FFFFFF;
-  transition: background-color 0.2s ease;
+  position: relative;
+  overflow: hidden;
   gap: 0.4rem;
+}
+
+.pill-resume::before {
+  background: var(--text-primary);
 }
 
 .pill-download-icon {
