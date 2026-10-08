@@ -67,6 +67,8 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  background: #acbac8b1;
+  border-radius: 12px;
 }
 
 .project-visual img {
@@ -74,12 +76,11 @@
   right: 0;
   bottom: 0;
   display: block;
-  border-radius: 12px !important;
   width: 85%;
   height: 85%;
   object-fit: cover;
   object-position: center;
-  border-radius: 0px;
+  border-radius: 12px;
 }
 
 .project-info {
