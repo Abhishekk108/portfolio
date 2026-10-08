@@ -13,6 +13,7 @@
   padding: 0.3rem 0.6rem;
   width: 40rem;
   background: var(--text-primary);
+  border: 0;
   border-radius: 999px;
   box-shadow: 0 10px 30px rgba(15, 23, 42, 0.18);
 }
@@ -35,8 +36,10 @@
 
 .pill-logo {
   width: 2.5rem;
-  background: var(--accent);
-  color: #FFFFFF;
+  background: var(--site-bg);
+  color: var(--text-primary);
+  position: relative;
+  overflow: hidden;
 }
 
 .pill-nav-logo,
@@ -58,6 +61,7 @@
 .pill {
   padding: 0 1rem;
   background: var(--site-bg);
+  border: 0;
   color: var(--text-primary);
   position: relative;
   overflow: hidden;
@@ -65,7 +69,8 @@
 }
 
 .pill::before,
-.pill-resume::before {
+.pill-resume::before,
+.pill-logo::before {
   content: '';
   position: absolute;
   left: 50%;
@@ -81,17 +86,20 @@
 }
 
 .pill:hover,
-.pill-resume:hover {
-  color: #FFFFFF;
+.pill-resume:hover,
+.pill-logo:hover {
+  color: var(--site-bg);
 }
 
 .pill:hover::before,
-.pill-resume:hover::before {
+.pill-resume:hover::before,
+.pill-logo:hover::before {
   transform: translateX(-50%) scale(1);
 }
 
 .pill > span,
 .pill-resume > span,
+.pill-logo > span,
 .pill-download-icon {
   position: relative;
   z-index: 1;
@@ -99,15 +107,16 @@
 
 .pill-resume {
   padding: 0 1rem;
-  background: var(--accent);
-  color: #FFFFFF;
+  background: var(--site-bg);
+  border: 0;
+  color: var(--text-primary);
   position: relative;
   overflow: hidden;
   gap: 0.4rem;
 }
 
 .pill-resume::before {
-  background: var(--text-primary);
+  background: var(--accent);
 }
 
 .pill-download-icon {
