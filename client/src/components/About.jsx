@@ -10,7 +10,7 @@ export default function About() {
       <div className="container">
         <div className="about-content" ref={ref}>
           <h2 className="section-title">
-            <span className="title-number">01.</span> About Me
+            About Me
           </h2>
 
           <div className="about-grid">

@@ -10,7 +10,7 @@ export default function Achievements() {
       <div className="container">
         <div className="achievements-content" ref={ref}>
           <h2 className="section-title">
-            <span className="title-number">04.</span> Leadership & Achievements
+            Leadership & Achievements
           </h2>
 
           <div className="timeline">

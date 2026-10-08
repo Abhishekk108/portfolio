@@ -10,7 +10,7 @@ export default function Skills() {
       <div className="container">
         <div className="skills-content" ref={ref}>
           <h2 className="section-title">
-            <span className="title-number">03.</span> Skills & Technologies
+            Skills & Technologies
           </h2>
 
           <div className="skills-grid">

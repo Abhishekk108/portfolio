@@ -54,7 +54,7 @@ export default function Contact() {
       <div className="container">
         <div className="contact-content" ref={ref}>
           <h2 className="section-title">
-            <span className="title-number">05.</span> Let's Build Something Together
+            Let's Build Something Together
           </h2>
 
           <div className="contact-grid">
