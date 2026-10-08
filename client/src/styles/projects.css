@@ -83,6 +83,89 @@
   border-radius: 12px;
 }
 
+/* Soft pastel colors for each project image box */
+
+/* Eligify */
+.projects-grid > .project-card:nth-child(1) .project-visual {
+  background: #E8E0D2;
+}
+
+/* Fraud Netra */
+.projects-grid > .project-card:nth-child(2) .project-visual {
+  background: #DDEBE2;
+}
+
+/* BloodConnect */
+.projects-grid > .project-card:nth-child(3) .project-visual {
+  background: #F0DCDC;
+}
+
+/* Shortify */
+.projects-grid > .project-card:nth-child(4) .project-visual {
+  background: #E2E2F8;
+}
+
+/* TaskPilot */
+.projects-grid > .project-card:nth-child(5) .project-visual {
+  background: #E8E1F2;
+}
+
+/* ContIq */
+.projects-grid > .project-card:nth-child(6) .project-visual {
+  background: #F1E1DF;
+}
+
+/* CloudCast */
+.projects-grid > .project-card:nth-child(7) .project-visual {
+  background: #E2DDEC;
+}
+
+/* NotesHub */
+.projects-grid > .project-card:nth-child(8) .project-visual {
+  background: #E8E7E2;
+}
+
+
+/* Eligify */
+.projects-grid > .project-card:nth-child(1) .project-visual {
+  background: linear-gradient(135deg, #f6f9fc, #378fe1);
+}
+
+/* Fraud Netra */
+.projects-grid > .project-card:nth-child(2) .project-visual {
+  background: linear-gradient(135deg, #edf4f0, #21ec75);
+}
+
+/* BloodConnect */
+.projects-grid > .project-card:nth-child(3) .project-visual {
+  background: linear-gradient(135deg, #f1e7e7, #e54242);
+}
+
+/* Shortify */
+.projects-grid > .project-card:nth-child(4) .project-visual {
+  background: linear-gradient(135deg, #ebebf3, #2f3dfe);
+}
+
+/* TaskPilot */
+.projects-grid > .project-card:nth-child(5) .project-visual {
+  background: linear-gradient(135deg, #EBE5F3, #DDD5E9);
+}
+
+/* ContIq */
+.projects-grid > .project-card:nth-child(6) .project-visual {
+  background: linear-gradient(135deg, #F3E5E3, #E9D5D2);
+}
+
+/* CloudCast */
+.projects-grid > .project-card:nth-child(7) .project-visual {
+  background: linear-gradient(135deg, #E7E0F0, #060606);
+}
+
+/* NotesHub */
+.projects-grid > .project-card:nth-child(8) .project-visual {
+  background: linear-gradient(135deg, #EBEAE5, #de7c13);
+}
+
 .project-info {
   height: 100%;
   display: flex;
