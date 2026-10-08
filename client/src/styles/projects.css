@@ -158,7 +158,7 @@
 
 /* CloudCast */
 .projects-grid > .project-card:nth-child(7) .project-visual {
-  background: linear-gradient(135deg, #E7E0F0, #060606);
+  background: linear-gradient(135deg, #E7E0F0, #0A1629);
 }
 
 /* NotesHub */
@@ -193,15 +193,29 @@
   line-height: 1.2;
 }
 
-.project-github {
-  color: var(--text-secondary);
-  transition: var(--transition);
+.project-links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
   flex-shrink: 0;
 }
 
-.project-github:hover {
+.project-link {
+  color: var(--text-secondary);
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-link:not(.project-link-disabled):hover {
   color: var(--accent);
   transform: scale(1.1);
+}
+
+.project-link-disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
 }
 
 .project-subtitle {
