@@ -212,32 +212,3 @@ export const skillCategories = [
     skills: ['Firebase Authentication', 'Leaflet', 'Graph Algorithms', 'Data Visualization']
   }
 ]
-
-export const achievements = [
-  {
-    title: 'RIFT 2026 Hackathon',
-    role: 'Team Lead',
-    date: 'Jan 2026',
-    location: 'India',
-    type: 'National-Level Hackathon Participant',
-    bullets: [
-      'Shortlisted among Top 2000 teams out of 8000+ nationwide registrations',
-      'Led 3-member team to build "Fraud Netra", real-time financial fraud detection system',
-      'Designed architecture and optimized backend to process 10K+ transactions under strict time constraints (10s)',
-      'Coordinated task allocation, debugging, and final deployment in a 24-hour hackathon window'
-    ]
-  },
-  {
-    title: 'Pragyantra Hackathon',
-    role: 'Team Lead',
-    date: 'April 2026',
-    location: 'India',
-    type: 'National-Level Hackathon Participant',
-    bullets: [
-      'Led 3-member team to build "SaarthiYantra" — AI-powered welfare scheme discovery engine for persons with disabilities',
-      'Designed and implemented rule-based eligibility matching and scoring system (0–100) achieving 80% precision in recommendations',
-      'Full-stack architecture using React, Node.js, Express with multilingual AI explanations via Groq API',
-      'Offline support using Service Workers + PDF document generation for improved accessibility'
-    ]
-  }
-]

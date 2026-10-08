@@ -8,8 +8,7 @@ const navItems = [
     textColor: 'var(--text-primary)',
     links: [
       { label: 'Overview', href: '#about', ariaLabel: 'Go to About section' },
-      { label: 'Skills', href: '#skills', ariaLabel: 'Go to Skills section' },
-      { label: 'Achievements', href: '#achievements', ariaLabel: 'Go to Achievements section' }
+      { label: 'Skills', href: '#skills', ariaLabel: 'Go to Skills section' }
     ]
   },
   {
