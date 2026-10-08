@@ -1,7 +1,8 @@
 :root {
-  --bg-primary: #F8FAFC;
-  --bg-secondary: #F8FAFC;
-  --bg-card: #FFFFFF;
+  --site-bg: #FFFFFF;
+  --bg-primary: var(--site-bg);
+  --bg-secondary: var(--site-bg);
+  --bg-card: var(--site-bg);
   --accent: #2563EB;
   --accent-hover: #1D4ED8;
   --electric-effect-color: #2563EB;
@@ -19,9 +20,9 @@
 }
 
 [data-theme="light"] {
-  --bg-primary: #ffffff;
-  --bg-secondary: #F8FAFC;
-  --bg-card: #FFFFFF;
+  --bg-primary: var(--site-bg);
+  --bg-secondary: var(--site-bg);
+  --bg-card: var(--site-bg);
   --accent: #2563EB;
   --accent-hover: #1D4ED8;
   --electric-effect-color: #2563EB;
@@ -34,9 +35,9 @@
 }
 
 [data-theme="dark"] {
-  --bg-primary: #0F172A;
-  --bg-secondary: #111827;
-  --bg-card: #1E293B;
+  --bg-primary: var(--site-bg);
+  --bg-secondary: var(--site-bg);
+  --bg-card: var(--site-bg);
   --accent: #3B82F6;
   --accent-hover: #2563EB;
   --electric-effect-color: #ffffff;
