@@ -8,13 +8,26 @@ export const personalInfo = {
   location: 'Chikhali, Pune, Maharashtra 411062'
 }
 
-export const education = {
-  college: 'PES Modern College of Engineering, Pune',
-  degree: 'B.Tech – Artificial Intelligence & Data Science',
-  cgpa: '8.52 / 10',
-  year: '2024–2028',
-  currentYear: '3rd year'
-}
+export const education = [
+  {
+    institution: 'Pimpri-Chinchwad College of Engineering and Research',
+    degree: 'Bachelor of Engineering in Computer Engineering',
+    score: 'CGPA: 9.3',
+    period: 'November 2022 – Present'
+  },
+  {
+    institution: 'Laxminarayan Jr. College, Khamgaon',
+    degree: '12th HSC',
+    score: 'Percentage: 86%',
+    period: 'June 2021 – June 2022'
+  },
+  {
+    institution: 'Sanskar Dnyanpeeth, Khamgaon',
+    degree: '10th CBSE',
+    score: 'Percentage: 96.4%',
+    period: 'June 2019 – June 2020'
+  }
+]
 
 export const coursework = [
   'Data Structures & Algorithms',
