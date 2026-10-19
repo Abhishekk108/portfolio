@@ -32,15 +32,15 @@ export default function About() {
 
               <div className="about-stats">
                 <div className="stat-card">
-                  <div className="stat-value">{education.cgpa}</div>
+                  <div className="stat-value">{education[0].score.replace('CGPA: ', '')}</div>
                   <div className="stat-label">CGPA</div>
                 </div>
                 <div className="stat-card">
-                  <div className="stat-value">{education.currentYear}</div>
+                  <div className="stat-value">3nd Year</div>
                   <div className="stat-label">Current Year</div>
                 </div>
                 <div className="stat-card">
-                  <div className="stat-value">{education.year}</div>
+                  <div className="stat-value">2024–Present</div>
                   <div className="stat-label">Batch</div>
                 </div>
               </div>

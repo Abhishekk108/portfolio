@@ -10,22 +10,22 @@ export const personalInfo = {
 
 export const education = [
   {
-    institution: 'Pimpri-Chinchwad College of Engineering and Research',
-    degree: 'Bachelor of Engineering in Computer Engineering',
-    score: 'CGPA: 9.3',
-    period: 'November 2022 – Present'
+    institution: 'PES Modern College of Engineering, Shivajinagar, Pune',
+    degree: 'Bachelor of Technology in Artificial Intelligence and Data Science',
+    score: 'CGPA: 8.32',
+    period: 'November 2024 – Present'
   },
   {
-    institution: 'Laxminarayan Jr. College, Khamgaon',
+    institution: 'SMV Junior College, Akurdi, Pune',
     degree: '12th HSC',
-    score: 'Percentage: 86%',
-    period: 'June 2021 – June 2022'
+    score: 'Percentage: 82.20%',
+    period: 'June 2023 – June 2024'
   },
   {
-    institution: 'Sanskar Dnyanpeeth, Khamgaon',
-    degree: '10th CBSE',
-    score: 'Percentage: 96.4%',
-    period: 'June 2019 – June 2020'
+    institution: 'DEMS , Chikhali, Pune',
+    degree: '10th',
+    score: 'Percentage: 86.80%',
+    period: 'June 2021 – June 2022'
   }
 ]
 
