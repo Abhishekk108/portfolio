@@ -18,7 +18,7 @@
 
 .about-text p {
   color: var(--text-secondary);
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   line-height: 1.8;
   margin-bottom: 1.5rem;
 }
@@ -69,6 +69,7 @@
 .about-coursework {
   background: var(--bg-card);
   padding: 2rem;
+  font-size: 2rem;
   border-radius: var(--radius);
   border: 1px solid var(--border);
   height: fit-content;
@@ -78,7 +79,7 @@
 .about-coursework h3 {
   color: var(--text-primary);
   margin-bottom: 1.5rem;
-  font-size: 1.3rem;
+  font-size: 2rem;
 }
 
 .coursework-chips {
@@ -97,7 +98,7 @@
   color: var(--accent);
   padding: 0.8rem 1rem;
   border-radius: 999px;
-  font-size: 0.9rem;
+  font-size: 1rem;
   border: 1px solid rgba(0, 229, 255, 0.2);
   transition: var(--transition);
   font-weight: 500;

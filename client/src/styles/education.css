@@ -55,20 +55,20 @@
 }
 
 .education-institution {
-  font-size: 1rem;
+  font-size: 1.6rem;
   font-weight: 700;
   color: var(--text-primary);
   margin: 0 0 0.25rem;
 }
 
 .education-degree {
-  font-size: 0.9rem;
+  font-size: 1.2rem;
   color: var(--text-secondary);
   margin: 0 0 0.25rem;
 }
 
 .education-score {
-  font-size: 0.875rem;
+  font-size: 1rem;
   color: var(--accent);
   font-weight: 500;
   margin: 0;
@@ -76,7 +76,7 @@
 
 /* Right side: period */
 .education-period {
-  font-size: 0.85rem;
+  font-size: 1.2rem;
   color: var(--text-secondary);
   white-space: nowrap;
   flex-shrink: 0;
