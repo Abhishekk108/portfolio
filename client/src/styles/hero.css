@@ -39,9 +39,10 @@
 }
 
 .hero-name {
+  font-family: 'Kaushan Script', cursive;
   font-size: clamp(2.6rem, 3.9vw, 6rem);
   line-height: 0.92;
-  font-weight: 700;
+  font-weight: 400;
   margin-bottom: 1rem;
   white-space: nowrap;
   background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent) 100%);

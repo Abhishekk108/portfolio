@@ -16,18 +16,13 @@ export default function About() {
           <div className="about-grid">
             <div className="about-text">
               <p>
-                I'm a <strong>B.Tech student specializing in Artificial Intelligence &amp; Data Science</strong> at{' '}
-                <strong>PES Modern College of Engineering, Pune</strong>, with a strong interest in{' '}
-                <strong>software development, backend engineering, and AI-driven applications</strong>.
+                I'm a B.Tech student specializing in Artificial Intelligence & Data Science at PES Modern College of Engineering, Pune, with a strong interest in software development, backend engineering, and AI-driven applications.
               </p>
               <p>
-                I enjoy building practical solutions that combine <strong>clean software engineering with intelligent technologies</strong>. My experience spans{' '}
-                <strong>full-stack development, backend systems, databases, AI/ML, and REST APIs</strong>, while I continuously strengthen my{' '}
-                problem-solving skills through <strong>Data Structures &amp; Algorithms and competitive programming</strong>.
+                I enjoy building practical solutions that combine clean software engineering with intelligent technologies. My experience spans full-stack development, backend systems, databases, AI/ML, and REST APIs, while I continuously strengthen my problem-solving skills through Data Structures & Algorithms and competitive programming.
               </p>
               <p>
-                I'm particularly interested in <strong>backend engineering and AI-powered software</strong>, and I'm always looking for opportunities to work on challenging problems,{' '}
-                explore new technologies, and grow as a software engineer.
+                I'm particularly interested in backend engineering and AI-powered software, and I'm always looking for opportunities to work on challenging problems, explore new technologies, and grow as a software engineer.
               </p>
 
               <div className="about-stats">
