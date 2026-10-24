@@ -1,4 +1,4 @@
-import { education, coursework } from '../data/portfolioData'
+import { education } from '../data/portfolioData'
 import useScrollReveal from '../hooks/useScrollReveal'
 import '../styles/about.css'
 
@@ -38,17 +38,6 @@ export default function About() {
                   <div className="stat-value">2024–Present</div>
                   <div className="stat-label">Batch</div>
                 </div>
-              </div>
-            </div>
-
-            <div className="about-coursework">
-              <h3>Relevant Coursework</h3>
-              <div className="coursework-chips">
-                {coursework.map((course, index) => (
-                  <span key={index} className="chip">
-                    {course}
-                  </span>
-                ))}
               </div>
             </div>
           </div>
