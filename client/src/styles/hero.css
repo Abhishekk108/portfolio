@@ -63,16 +63,6 @@
   animation: fadeInUp 0.6s ease 0.4s forwards;
 }
 
-.cursor {
-  color: var(--accent);
-  animation: blink 1s infinite;
-}
-
-@keyframes blink {
-  0%, 50% { opacity: 1; }
-  51%, 100% { opacity: 0; }
-}
-
 .hero-bio {
   font-size: 1.1rem;
   color: var(--text-secondary);

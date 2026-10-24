@@ -16,8 +16,7 @@ export default function About() {
           <div className="about-grid">
             <div className="about-text">
               <p>
-                I'm a B.Tech student specializing in Artificial Intelligence & Data Science at PES Modern College of Engineering, Pune, with a strong interest in software development, backend engineering, and AI-driven applications.
-              </p>
+                I'm pursuing a B.Tech in Artificial Intelligence & Data Science (AIDS) at PES Modern College of Engineering, Pune, with Honors in Advanced Web Development (AWD). I'm passionate about software engineering, backend development, and building AI-driven applications that solve real-world problems.              </p>
               <p>
                 I enjoy building practical solutions that combine clean software engineering with intelligent technologies. My experience spans full-stack development, backend systems, databases, AI/ML, and REST APIs, while I continuously strengthen my problem-solving skills through Data Structures & Algorithms and competitive programming.
               </p>

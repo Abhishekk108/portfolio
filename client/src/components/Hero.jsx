@@ -1,24 +1,8 @@
-import { useState, useEffect } from 'react'
 import { personalInfo } from '../data/portfolioData'
 import '../styles/hero.css'
 
 export default function Hero() {
-  const [typedText, setTypedText] = useState('')
-  const fullText = 'AI & Data Science Student · Full Stack Developer '
-
-  useEffect(() => {
-    let index = 0
-    const timer = setInterval(() => {
-      if (index <= fullText.length) {
-        setTypedText(fullText.slice(0, index))
-        index++
-      } else {
-        clearInterval(timer)
-      }
-    }, 50)
-
-    return () => clearInterval(timer)
-  }, [])
+  const subtitle = 'AI & Data Science Student · Full Stack Developer'
 
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId)
@@ -34,8 +18,7 @@ export default function Hero() {
           <p className="hero-greeting">Hi, I'm</p>
           <h1 className="hero-name">{personalInfo.name}</h1>
           <p className="hero-subtitle">
-            {typedText}
-            <span className="cursor">|</span>
+            {subtitle}
           </p>
 
           <div className="hero-cta">
