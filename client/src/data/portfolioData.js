@@ -38,10 +38,7 @@ export const coursework = [
   'Data Science',
   'Object Oriented Programming',
   'Database Management Systems',
-  'Probability & Statistics',
-  'Discrete Mathematics',
-  'Software Engineering',
-  'Web Technologies'
+  'Deep Learning'
 ]
 
 export const projects = [
@@ -192,14 +189,14 @@ export const projects = [
   }
 ]
 
-export const skillCategories = [
+export const skillCategories =[
   {
     label: 'Languages',
-    skills: ['Python', 'Java', 'C', 'C++', 'JavaScript', 'SQL']
+    skills: ['Java', 'JavaScript', 'Python', 'PHP', 'SQL']
   },
   {
     label: 'Frontend',
-    skills: ['React.js', 'HTML5', 'CSS3', 'Bootstrap']
+    skills: ['React.js', 'HTML5', 'CSS3']
   },
   {
     label: 'Backend',
@@ -207,22 +204,15 @@ export const skillCategories = [
   },
   {
     label: 'Databases',
-    skills: ['MongoDB', 'Firebase Firestore']
+    skills: ['MongoDB', 'MySQL', 'Firebase']
   },
   {
     label: 'AI & ML',
-    skills: ['RAG', 'LLM Workflows', 'Prompt Engineering', 'Vector Search', 'Model Fine-tuning', 'NLP', 'Computer Vision']
-  },
-  {
-    label: 'Python Libraries',
-    skills: ['NumPy', 'Pandas', 'Matplotlib', 'Seaborn', 'Scikit-learn']
+    skills: ['RAG', 'LLMs', 'LangChain', 'Vector Search']
   },
   {
     label: 'Tools & Platforms',
-    skills: ['Git', 'GitHub', 'VS Code', 'Google Cloud Platform', 'Vercel']
-  },
-  {
-    label: 'Technologies',
-    skills: ['Firebase Authentication', 'Leaflet', 'Graph Algorithms', 'Data Visualization']
+    skills: ['Git', 'GitHub', 'Docker', 'VS Code', 'Vercel']
   }
 ]
+
