@@ -5,11 +5,9 @@
 }
 
 .footer-content {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 0.5fr;
-  gap: 3rem;
-  margin-bottom: 2rem;
-  align-items: start;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
 }
 
 .footer-left {
@@ -37,6 +35,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 1.5rem;
+  padding-top: 1rem;
 }
 
 .footer-links a {
