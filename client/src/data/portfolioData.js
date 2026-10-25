@@ -134,6 +134,7 @@ export const projects = [
     bullets: ['PDF ingestion', 'Vector search', 'Cited answers', 'RAG pipeline'],
     highlight: null,
     visual: 'ContIq',
+    image: '/projects/Contiq.png',
     visualStyle: {
       background: 'linear-gradient(135deg, rgba(168,85,247,0.22), rgba(15,23,42,0.9))'
     }
