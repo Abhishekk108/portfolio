@@ -102,7 +102,7 @@ export default function Hero() {
         <div className="hero-image-card">
           <div className="hero-image-frame">
             <img
-              src="./public/avatar.jpeg"
+              src="./avatar.jpeg"
               alt="Abhishek"
               className="hero-portrait"
             />
