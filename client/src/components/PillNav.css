@@ -100,9 +100,14 @@
 .pill > span,
 .pill-resume > span,
 .pill-logo > span,
+.pill-logo > i,
 .pill-download-icon {
   position: relative;
   z-index: 1;
+}
+
+.pill-logo > i {
+  font-size: 1.15rem;
 }
 
 .pill-resume {

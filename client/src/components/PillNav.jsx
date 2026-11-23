@@ -11,7 +11,7 @@ export default function PillNav() {
       <nav className="pill-nav" aria-label="Primary navigation">
         <div className="pill-nav-logo">
           <a className="pill-logo" href="#hero" aria-label="Go to home">
-            <span>AK</span>
+            <i className="fa-solid fa-terminal" aria-hidden="true"></i>
           </a>
         </div>
 
