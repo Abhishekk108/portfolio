@@ -104,22 +104,6 @@ export const projects = [
     }
   },
   {
-    id: 4,
-    title: 'TaskPilot',
-    subtitle: 'AI-Powered Task Management Agent',
-    summary: 'CLI-based AI todo agent that turns natural-language commands into managed tasks using LLM interpretation and persisted schemas.',
-    tags: ['Node.js', 'Groq LLM', 'PostgreSQL', 'Drizzle ORM', 'Docker'],
-    date: '2025',
-    github: 'https://github.com/Abhishekk108/TaskPilot',
-    description: 'CLI-based AI todo agent that manages tasks through natural language, using an LLM to interpret commands and a Postgres-backed store with schema-driven migrations for persistence.',
-    bullets: ['Natural-language task handling', 'Postgres persistence', 'Schema migrations', 'LLM orchestration'],
-    highlight: null,
-    visual: 'TaskPilot',
-    visualStyle: {
-      background: 'linear-gradient(135deg, rgba(45,212,191,0.2), rgba(15,23,42,0.9))'
-    }
-  },
-  {
     id: 5,
     title: 'ContIq',
     subtitle: 'RAG-Powered Document Q&A Platform',
@@ -215,4 +199,3 @@ export const skillCategories =[
     skills: ['Git', 'GitHub', 'Docker', 'VS Code', 'Vercel']
   }
 ]
-

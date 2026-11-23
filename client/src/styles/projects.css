@@ -134,23 +134,18 @@
   background: #E2E2F8;
 }
 
-/* TaskPilot */
-.projects-grid > .project-card:nth-child(5) .project-visual {
-  background: #E8E1F2;
-}
-
 /* ContIq */
-.projects-grid > .project-card:nth-child(6) .project-visual {
+.projects-grid > .project-card:nth-child(5) .project-visual {
   background: #F1E1DF;
 }
 
 /* CloudCast */
-.projects-grid > .project-card:nth-child(7) .project-visual {
+.projects-grid > .project-card:nth-child(6) .project-visual {
   background: #E2DDEC;
 }
 
 /* NotesHub */
-.projects-grid > .project-card:nth-child(8) .project-visual {
+.projects-grid > .project-card:nth-child(7) .project-visual {
   background: #E8E7E2;
 }
 
@@ -175,23 +170,18 @@
   background: linear-gradient(135deg, #ebebf3, #2f3dfe);
 }
 
-/* TaskPilot */
-.projects-grid > .project-card:nth-child(5) .project-visual {
-  background: linear-gradient(135deg, #EBE5F3, #DDD5E9);
-}
-
 /* ContIq */
-.projects-grid > .project-card:nth-child(6) .project-visual {
+.projects-grid > .project-card:nth-child(5) .project-visual {
   background: linear-gradient(135deg, #F3E5E3, #E9D5D2);
 }
 
 /* CloudCast */
-.projects-grid > .project-card:nth-child(7) .project-visual {
+.projects-grid > .project-card:nth-child(6) .project-visual {
   background: linear-gradient(135deg, #E7E0F0, #0A1629);
 }
 
 /* NotesHub */
-.projects-grid > .project-card:nth-child(8) .project-visual {
+.projects-grid > .project-card:nth-child(7) .project-visual {
   background: linear-gradient(135deg, #EBEAE5, #de7c13);
 }
 
