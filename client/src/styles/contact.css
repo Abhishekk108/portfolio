@@ -32,6 +32,12 @@
   border-radius: var(--radius);
   color: var(--text-secondary);
   transition: var(--transition);
+  min-width: 0;
+}
+
+.contact-link span {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .contact-link:hover {
@@ -137,5 +143,31 @@
 
   .contact-form {
     padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-intro {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .contact-form {
+    padding: 1rem;
+  }
+
+  .form-group {
+    margin-bottom: 1.15rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    padding: 0.8rem;
+    font-size: 0.95rem;
+  }
+
+  .contact-location {
+    font-size: 0.9rem;
+    padding: 0.85rem;
   }
 }

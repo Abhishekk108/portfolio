@@ -80,6 +80,7 @@ body,
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 0 20px;
+  width: 100%;
 }
 
 section {
@@ -160,5 +161,23 @@ button {
 
   h3 {
     font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  section {
+    padding: 48px 16px;
+  }
+
+  h2 {
+    font-size: clamp(1.7rem, 8vw, 2rem);
+  }
+
+  h3 {
+    font-size: 1.35rem;
   }
 }

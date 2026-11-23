@@ -87,7 +87,7 @@
 
 @media (max-width: 768px) {
   .footer-content {
-    grid-template-columns: 1fr;
+    flex-direction: column;
     gap: 2rem;
   }
 
@@ -98,5 +98,19 @@
 
   .footer-social {
     justify-content: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 2.25rem 16px 1.5rem;
+  }
+
+  .footer-links {
+    gap: 0.65rem;
+  }
+
+  .footer-bottom {
+    padding-top: 1.5rem;
   }
 }

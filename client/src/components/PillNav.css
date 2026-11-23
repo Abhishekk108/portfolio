@@ -132,10 +132,52 @@
 @media (max-width: 768px) {
   .pill-nav-container {
     width: calc(100% - 2rem);
+    max-width: 40rem;
   }
 
   .pill-nav {
     width: 100%;
     justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .pill-nav-container {
+    top: 0.75rem;
+    width: calc(100% - 1.25rem);
+  }
+
+  .pill-nav {
+    grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+    padding: 0.25rem 0.4rem;
+  }
+
+  .pill,
+  .pill-resume,
+  .pill-logo {
+    height: 2.25rem;
+    font-size: 0.85rem;
+  }
+
+  .pill-logo {
+    width: 2.25rem;
+  }
+
+  .pill {
+    padding: 0 0.55rem;
+  }
+
+  .pill-resume {
+    padding: 0 0.65rem;
+    gap: 0.25rem;
+  }
+
+  .pill-download-icon {
+    width: 0.85rem;
+    height: 0.85rem;
+  }
+
+  .pill-nav-items {
+    gap: 0.1rem;
   }
 }

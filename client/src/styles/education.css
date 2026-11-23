@@ -92,5 +92,16 @@
 
   .education-period {
     padding-left: calc(12px + 1.5rem);
+    white-space: normal;
+    font-size: 1rem;
+  }
+
+  .education-institution {
+    font-size: 1.3rem;
+    overflow-wrap: anywhere;
+  }
+
+  .education-degree {
+    font-size: 1rem;
   }
 }
