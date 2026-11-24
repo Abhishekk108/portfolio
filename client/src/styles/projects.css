@@ -26,7 +26,7 @@
   left: calc(50% - 0.75rem);
   width: 1.5rem;
   height: 2px;
-  background: #0b0b0b;
+  background: var(--border);
   transform: translateY(-50%);
 }
 
@@ -65,7 +65,7 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: #acbac8b1;
+  background: var(--bg-secondary);
   border-radius: 12px;
   box-sizing: border-box;
 }
@@ -116,73 +116,73 @@
 
 /* Eligify */
 .projects-grid > .project-card:nth-child(1) .project-visual {
-  background: #E8E0D2;
+  background: #FAFAFA;
 }
 
 /* Fraud Netra */
 .projects-grid > .project-card:nth-child(2) .project-visual {
-  background: #DDEBE2;
+  background: #FAFAFA;
 }
 
 /* BloodConnect */
 .projects-grid > .project-card:nth-child(3) .project-visual {
-  background: #F0DCDC;
+  background: #FAFAFA;
 }
 
 /* Shortify */
 .projects-grid > .project-card:nth-child(4) .project-visual {
-  background: #E2E2F8;
+  background: #FAFAFA;
 }
 
 /* ContIq */
 .projects-grid > .project-card:nth-child(5) .project-visual {
-  background: #F1E1DF;
+  background: #FAFAFA;
 }
 
 /* CloudCast */
 .projects-grid > .project-card:nth-child(6) .project-visual {
-  background: #E2DDEC;
+  background: #FAFAFA;
 }
 
 /* NotesHub */
 .projects-grid > .project-card:nth-child(7) .project-visual {
-  background: #E8E7E2;
+  background: #FAFAFA;
 }
 
 
 /* Eligify */
 .projects-grid > .project-card:nth-child(1) .project-visual {
-  background: linear-gradient(135deg, #f6f9fc, #378fe1);
+  background: #FAFAFA;
 }
 
 /* Fraud Netra */
 .projects-grid > .project-card:nth-child(2) .project-visual {
-  background: linear-gradient(135deg, #edf4f0, #21ec75);
+  background: #FAFAFA;
 }
 
 /* BloodConnect */
 .projects-grid > .project-card:nth-child(3) .project-visual {
-  background: linear-gradient(135deg, #f1e7e7, #e54242);
+  background: #FAFAFA;
 }
 
 /* Shortify */
 .projects-grid > .project-card:nth-child(4) .project-visual {
-  background: linear-gradient(135deg, #ebebf3, #2f3dfe);
+  background: #FAFAFA;
 }
 
 /* ContIq */
 .projects-grid > .project-card:nth-child(5) .project-visual {
-  background: linear-gradient(135deg, #F3E5E3, #E9D5D2);
+  background: #FAFAFA;
 }
 
 /* CloudCast */
 .projects-grid > .project-card:nth-child(6) .project-visual {
-  background: linear-gradient(135deg, #E7E0F0, #0A1629);
+  background: #FAFAFA;
 }
 
 /* NotesHub */
 .projects-grid > .project-card:nth-child(7) .project-visual {
-  background: linear-gradient(135deg, #EBEAE5, #de7c13);
+  background: #FAFAFA;
 }
 
 .project-info {
@@ -191,8 +191,8 @@
   flex-direction: column;
   justify-content: center;
   padding: 1.5rem 1.5rem 1.25rem;
-  background: rgba(255, 255, 255, 0.781);
-  border: 0px solid rgba(11, 11, 11, 0.3);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
   border-radius: 15px;  
 }
 
@@ -264,7 +264,7 @@
   border-radius: 8px;
   font-size: 0.77rem;
   font-family: var(--font-display);
-  border: 1px solid rgba(0, 229, 255, 0.2);
+  border: 1px solid var(--border);
   font-weight: 500;
 }
 

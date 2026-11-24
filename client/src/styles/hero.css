@@ -6,6 +6,10 @@
   justify-content: center;
   padding-top: 80px;
   overflow: hidden;
+  background-image:
+    linear-gradient(var(--grid-pattern) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-pattern) 1px, transparent 1px);
+  background-size: 32px 32px;
 }
 
 .hero-content {
@@ -93,24 +97,25 @@
 }
 
 .btn-primary {
-  background: var(--accent);
-  color: var(--bg-primary);
+  background: var(--button-bg);
+  color: var(--button-text);
+  border: 1px solid var(--border);
 }
 
 .btn-primary:hover {
-  background: var(--accent-hover);
+  background: var(--hover-bg);
   box-shadow: var(--accent-glow);
   transform: translateY(-3px);
 }
 
 .btn-secondary {
   background: transparent;
-  color: var(--accent);
-  border: 2px solid var(--accent);
+  color: var(--button-text);
+  border: 2px solid var(--border);
 }
 
 .btn-secondary:hover {
-  background: var(--accent-soft);
+  background: var(--hover-bg);
   transform: translateY(-3px);
 }
 
@@ -231,7 +236,7 @@
   background: var(--bg-card);
   border-radius: 16px;
   backdrop-filter: blur(10px);
-  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.2), 0 0 80px rgba(37, 99, 235, 0.1);
+  box-shadow: 0 8px 24px rgba(17, 17, 17, 0.08);
 }
 
 
@@ -311,10 +316,11 @@
 
 .electric-contact-btn {
   padding: 0.75rem 1.5rem;
-  background: var(--accent);
+  background: var(--button-bg);
   border: none;
   border-radius: 8px;
-  color: var(--bg-card);
+  color: var(--button-text);
+  border: 1px solid var(--border);
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
@@ -323,8 +329,8 @@
 
 .electric-contact-btn:hover {
   transform: translateY(-2px);
-  background: var(--accent-hover);
-  box-shadow: 0 15px 50px rgba(37, 99, 235, 0.4);
+  background: var(--hover-bg);
+  box-shadow: 0 8px 20px rgba(17, 17, 17, 0.12);
 }
 
 @keyframes pulse {

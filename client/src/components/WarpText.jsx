@@ -146,7 +146,7 @@ function buildTextCanvas(container, width, height, dpr, props) {
 
 export default function WarpText({
   text,
-  color = '#f8f5ff',
+  color = '#111111',
   warpStrength = 0.08,
   warpScale = 1.7,
   speed = 0.55,

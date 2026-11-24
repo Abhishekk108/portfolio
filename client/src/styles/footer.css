@@ -1,6 +1,5 @@
 .footer {
   background: var(--bg-primary);
-  border-top: 1px solid var(--border);
   padding: 3rem 20px 2rem;
 }
 
@@ -75,7 +74,6 @@
 
 .footer-bottom {
   padding-top: 2rem;
-  border-top: 1px solid var(--border);
   text-align: center;
 }
 

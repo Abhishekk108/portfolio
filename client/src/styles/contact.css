@@ -1,5 +1,5 @@
 .contact {
-  background: var(--bg-secondary);
+  background: var(--bg-primary);
 }
 
 .contact-intro {
@@ -115,15 +115,15 @@
 }
 
 .form-status.success {
-  background: rgba(34, 197, 94, 0.1);
-  color: #22c55e;
-  border: 1px solid rgba(34, 197, 94, 0.3);
+  background: var(--button-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
 }
 
 .form-status.error {
-  background: rgba(239, 68, 68, 0.1);
-  color: #ef4444;
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  background: var(--hover-bg);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
 }
 
 .contact-form .btn {
