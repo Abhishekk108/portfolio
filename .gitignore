@@ -6,3 +6,11 @@ server/node_modules/
 .DS_Store
 /.vite
 *.log
+
+# Documentation - local only
+QUICK_START.md
+RESUME_UPLOAD_GUIDE.md
+
+# IDE
+.vscode/
+.idea/
